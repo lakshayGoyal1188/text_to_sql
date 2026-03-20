@@ -38,7 +38,7 @@ Streamlit
 Setup
 
 1 Clone repository
-git clone https://github.com/your-username/text_to_sql.git
+git clone https://github.com/lakshayGoyal1188/text_to_sql.git
 cd text_to_sql
 
 2 Install dependencies
